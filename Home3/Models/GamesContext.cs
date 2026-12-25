@@ -8,7 +8,6 @@ namespace ConsoleApp3Home.Models
     public class GamesContext : DbContext
     {
         public GamesContext() { }
-
         public virtual DbSet<Game> Games { get; set; }
         public virtual DbSet<GameEdition> GameEditions { get; set; }
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
