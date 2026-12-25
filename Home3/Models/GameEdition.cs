@@ -13,5 +13,4 @@ namespace ConsoleApp3Home.Models
 
         public Game? Game { get; set; }
     }
-
 }
