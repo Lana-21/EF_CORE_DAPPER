@@ -97,7 +97,7 @@ using (GamesContext context = new GamesContext())
             .FirstOrDefault();
         if (query8 != null)
             WriteLine(query8.Game?.Title + " " + query8.CopiesSold);
-        else WriteLine("Ігор не знайдено");
+        else WriteLine("Game not found");
         WriteLine("query9...Відображення Топ-3 найнепопулярніших ігор");
         var query9 = context.GameEditions
             .Include("Game")
